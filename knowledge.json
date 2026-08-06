@@ -1,0 +1,71 @@
+{
+  "business": {
+    "name": "Northside Bikes",
+    "tagline": "Bike shop and service center",
+    "escalationContact": "the shop team"
+  },
+  "escalationTriggers": [
+    "refund",
+    "complaint",
+    "lawyer",
+    "legal",
+    "chargeback",
+    "wholesale",
+    "custom build",
+    "speak to a human",
+    "talk to someone",
+    "manager"
+  ],
+  "entries": [
+    {
+      "id": "hours",
+      "keywords": ["hours", "open", "close", "closing", "opening", "today", "sunday", "weekend", "time"],
+      "answer": "We're open Monday to Friday 9am–7pm, Saturday 10am–6pm, and closed on Sundays."
+    },
+    {
+      "id": "location",
+      "keywords": ["where", "location", "address", "store", "shop", "located", "directions", "parking"],
+      "answer": "We have one location: 412 Northside Avenue. There's free street parking behind the building."
+    },
+    {
+      "id": "tuneup-price",
+      "keywords": ["tune", "tuneup", "service", "maintenance", "cost", "price", "how much", "repair"],
+      "answer": "A basic tune-up is $65 and takes 2 business days. The full overhaul is $180 and takes about a week."
+    },
+    {
+      "id": "warranty",
+      "keywords": ["warranty", "guarantee", "broken", "defect", "covered", "frame"],
+      "answer": "New bikes come with a 2-year manufacturer warranty on the frame and 90 days on components. Keep your receipt."
+    },
+    {
+      "id": "returns",
+      "keywords": ["return", "exchange", "swap", "wrong size", "send back", "policy"],
+      "answer": "Unused items can be returned within 30 days with the receipt. Bikes that have been ridden can be exchanged within 14 days."
+    },
+    {
+      "id": "shipping",
+      "keywords": ["shipping", "deliver", "delivery", "ship", "mail", "post"],
+      "answer": "We ship accessories nationwide in 3–5 business days. Complete bikes are pickup-only at the shop."
+    },
+    {
+      "id": "test-ride",
+      "keywords": ["test", "ride", "try", "demo", "appointment", "book"],
+      "answer": "Test rides are walk-in, no appointment needed. Bring a photo ID and we'll set you up."
+    },
+    {
+      "id": "ebike-battery",
+      "keywords": ["ebike", "e-bike", "electric", "battery", "range", "charge", "motor"],
+      "answer": "Our e-bikes run 40–70 km per charge depending on the model and assist level. A full charge takes about 4 hours."
+    },
+    {
+      "id": "sizing",
+      "keywords": ["size", "sizing", "height", "tall", "fit", "frame size", "which size"],
+      "answer": "Sizing goes by height: under 165cm is small, 165–178cm medium, 178–188cm large, above that extra-large. We fine-tune the fit in store."
+    },
+    {
+      "id": "financing",
+      "keywords": ["financing", "installments", "payment plan", "pay monthly", "credit"],
+      "answer": "We offer 6 and 12-month interest-free installments on purchases over $500."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "whatsapp-ai-support-agent",
+  "version": "1.0.0",
+  "description": "WhatsApp support agent that answers only from a knowledge base you control, with an auditable decision trace and human escalation.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "whatsapp",
+    "chatbot",
+    "ai-agent",
+    "customer-support",
+    "claude",
+    "twilio",
+    "rag"
+  ],
+  "license": "MIT",
+  "private": false
+}
